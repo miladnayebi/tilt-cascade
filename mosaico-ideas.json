@@ -1,0 +1,32 @@
+{
+  "schema": "mosaico-ideas/project-release/1",
+  "project": {
+    "title": "Tilt Cascade",
+    "content_type": "software",
+    "category_id": 26,
+    "tags": ["game", "toy", "physics", "tilt", "imu", "rainbow"]
+  },
+  "firmware": "build/tilt_cascade-system-update.irisfw",
+  "website": {
+    "readme": "release/website/readme.md",
+    "changelog": "release/website/changelog.md",
+    "covers": ["release/website/cover.png"]
+  },
+  "device": {
+    "default_locale": "en",
+    "presentations": {
+      "zh-CN": {
+        "name": "彩虹球瀑布",
+        "description": "600 颗彩虹小球随屏幕倾斜流动、堆积，穿过钉阵如瀑布倾泻。摇一摇把它们抛起，转动屏幕让它们旋转，用手指推开它们。",
+        "font": "release/assets/fonts/NotoSansSC-subset.otf",
+        "icon": "release/assets/icon.png"
+      },
+      "en": {
+        "name": "Tilt Cascade",
+        "description": "600 rainbow balls roll, pile up and cascade through pegs as you tilt the screen. Shake to fling them, rotate to swirl them, touch to push them around.",
+        "font": "release/assets/fonts/NotoSansSC-subset.otf",
+        "icon": "release/assets/icon.png"
+      }
+    }
+  }
+}
